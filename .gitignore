@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 ml-100k.zip
 data/
+.venv/
+data/
