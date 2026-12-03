@@ -1,0 +1,88 @@
+{
+  "user_id": 387,
+  "n_ratings": 246,
+  "loved": [
+    {
+      "title": "Freeway (1996)",
+      "rating": 5.0
+    },
+    {
+      "title": "Shining, The (1980)",
+      "rating": 5.0
+    },
+    {
+      "title": "Twelve Monkeys (1995)",
+      "rating": 5.0
+    },
+    {
+      "title": "Wallace & Gromit: The Best of Aardman Animation (1996)",
+      "rating": 5.0
+    },
+    {
+      "title": "Welcome to the Dollhouse (1995)",
+      "rating": 5.0
+    },
+    {
+      "title": "Bound (1996)",
+      "rating": 5.0
+    },
+    {
+      "title": "Smoke (1995)",
+      "rating": 5.0
+    },
+    {
+      "title": "Fargo (1996)",
+      "rating": 5.0
+    },
+    {
+      "title": "Waiting for Guffman (1996)",
+      "rating": 5.0
+    },
+    {
+      "title": "Paths of Glory (1957)",
+      "rating": 5.0
+    }
+  ],
+  "recommended": [
+    {
+      "title": "Casablanca (1942)",
+      "predicted": 4.27
+    },
+    {
+      "title": "Usual Suspects, The (1995)",
+      "predicted": 4.16
+    },
+    {
+      "title": "Manchurian Candidate, The (1962)",
+      "predicted": 4.1
+    },
+    {
+      "title": "Citizen Kane (1941)",
+      "predicted": 4.09
+    },
+    {
+      "title": "Silence of the Lambs, The (1991)",
+      "predicted": 4.07
+    },
+    {
+      "title": "Kolya (1996)",
+      "predicted": 4.02
+    },
+    {
+      "title": "Apt Pupil (1998)",
+      "predicted": 4.01
+    },
+    {
+      "title": "One Flew Over the Cuckoo's Nest (1975)",
+      "predicted": 4.01
+    },
+    {
+      "title": "North by Northwest (1959)",
+      "predicted": 4.01
+    },
+    {
+      "title": "Blade Runner (1982)",
+      "predicted": 4.01
+    }
+  ]
+}

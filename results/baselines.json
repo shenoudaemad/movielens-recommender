@@ -1,0 +1,7 @@
+{
+  "global_mean_rmse": 1.1218,
+  "user_item_mean_rmse": 0.978,
+  "n_train": 80000,
+  "n_test": 20000,
+  "k": 32
+}
